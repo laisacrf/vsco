@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <title>Clone VSCO - Fotos</title>
+</head>
+<body>
+    <h1>Fotos</h1>
+    <ul id="lista-fotos"></ul>
+
+    <script>
+        async function buscarFotos() {
+            try {
+                const resposta = await fetch('https://localhost:5001/api/fotos');
+                if (!resposta.ok) {
+                    throw new Error('Erro ao buscar fotos');
+                }
+                const fotos = await resposta.json();
+
+                const ul = document.getElementById('lista-fotos');
+                ul.innerHTML = '';
+
+                fotos.forEach(foto => {
+                    const li = document.createElement('li');
+                    li.textContent = `${foto.legenda} - ${foto.url}`;
+                    ul.appendChild(li);
+                });
+            } catch (erro) {
+                console.error(erro);
+            }
+        }
+
+        buscarFotos();
+    </script>
+</body>
+</html>

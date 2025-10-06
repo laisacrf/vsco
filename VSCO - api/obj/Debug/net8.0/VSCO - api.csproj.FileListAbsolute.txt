@@ -1,0 +1,7 @@
+C:\Users\430465624\Documents\VSCO - api\obj\Debug\net8.0\VSCO - api.csproj.AssemblyReference.cache
+C:\Users\430465624\Documents\VSCO - api\obj\Debug\net8.0\VSCO - api.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\430465624\Documents\VSCO - api\obj\Debug\net8.0\VSCO - api.AssemblyInfoInputs.cache
+C:\Users\430465624\Documents\VSCO - api\obj\Debug\net8.0\VSCO - api.AssemblyInfo.cs
+C:\Users\430465624\Documents\VSCO - api\obj\Debug\net8.0\VSCO - api.csproj.CoreCompileInputs.cache
+C:\Users\430465624\Documents\VSCO - api\obj\Debug\net8.0\VSCO - api.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\430465624\Documents\VSCO - api\obj\Debug\net8.0\VSCO - api.MvcApplicationPartsAssemblyInfo.cache
